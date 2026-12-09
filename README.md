@@ -20,6 +20,7 @@ bVan! is run by Billy VanVorst, with **[Raven Six Creative](https://bvansystems.
 ## Featured projects
 
 ### 1. [Realmforge](https://github.com/bVan566/realmforge): a complete, customizable Rainmeter desktop suite
+<a href="https://github.com/bVan566/realmforge"><img src="assets/realmforge-desktop.jpg" alt="Realmforge on a Windows desktop: performance, GPU, memory, network, storage and CPU monitors on the left; notification panel, application library, user profile, clock and weather in the middle; task manager, system controls, media player and wallpaper manager on the right; the setup wizard open in front and the application launcher bar along the bottom" width="100%"></a>
 
 One package turns a Windows desktop into a coordinated set of modules, all configured from a single **Control Panel**. No `.ini` editing, a first-run setup wizard where every step can be skipped, and saved layouts and themes you can import and export. Free community software from Raven Six Creative: no subscriptions, no ads, no paid features, no server and no data collection.
 
