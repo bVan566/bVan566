@@ -72,24 +72,13 @@ npm install chromachassis@next @videojs/html@10.3.0
 
 ### 3. [Megablock Legends](https://github.com/bVan566/megablock-legends-showcase): a cyberpunk roguelike in active development
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/bVan566/megablock-legends-showcase"><img src="assets/megablock-cover.jpg" alt="Megablock Legends development build: a Gunner fights a raider in an isometric maintenance workshop"></a>
-</td>
-<td width="50%" valign="top">
+<a href="https://github.com/bVan566/megablock-legends-showcase"><img src="assets/megablock-key-art.webp" alt="Megablock Legends key art: four mercenaries look out over a neon-lit cyberpunk city above the Megablocks, with the tagline Contracts. Descent. Legend., six feature highlights, and four panels for Fight, Explore, Loot and Return" width="100%"></a>
 
-An original isometric action roguelike built in Unity, set in a gritty city where technology and magic are just tools of the trade. Take contracts, descend into the Megablocks, fight, loot, and decide when to cash out.
-
-The playable prototype has real-time combat, two archetypes (Gunner and Technomage), procedural floors, a safehouse and persistent character progression.
+An original isometric cyberpunk-fantasy action roguelike built in Unity, set in a gritty city where technology and magic are just tools of the trade. Take contracts, descend into the Megablocks, fight, loot, and decide when to cash out. The playable prototype has real-time combat, two archetypes (Gunner and Technomage), procedural floors, a safehouse and persistent character progression.
 
 **Status:** in active development · private playtests · not publicly released
 
 [Screenshots, artwork and notes →](https://github.com/bVan566/megablock-legends-showcase) · [bvansystems.com →](https://bvansystems.com/creations/megablock-legends)
-
-</td>
-</tr>
-</table>
 
 ---
 
