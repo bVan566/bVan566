@@ -21,39 +21,25 @@ bVan! is run by Billy VanVorst, with **[Raven Six Creative](https://bvansystems.
 
 ### 1. [Realmforge](https://github.com/bVan566/realmforge): a complete, customizable Rainmeter desktop suite
 
-<table>
-<tr>
-<td width="55%" valign="top">
+One package turns a Windows desktop into a coordinated set of modules, all configured from a single **Control Panel**. No `.ini` editing, a first-run setup wizard where every step can be skipped, and saved layouts and themes you can import and export. Free community software from Raven Six Creative: no subscriptions, no ads, no paid features, no server and no data collection.
 
-One package turns a Windows desktop into a coordinated set of modules, all configured from a single **Control Panel**. No `.ini` editing, a first-run setup wizard where every step can be skipped, and saved layouts and themes you can import and export.
-
-Free community software from Raven Six Creative. No subscriptions, no ads, no paid features, no server and no data collection.
-
-**Status:** release candidate **1.0.0-RC1**, open for community use and feedback
-
-<a href="https://github.com/bVan566/realmforge/releases/download/v1.0.0-RC1/Realmforge_1.0.0-RC1.rmskin"><img src="https://img.shields.io/badge/Download-Realmforge__1.0.0--RC1.rmskin-7b3fe4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Realmforge_1.0.0-RC1.rmskin"></a><br>
-<a href="https://github.com/bVan566/realmforge/releases/tag/v1.0.0-RC1"><img src="https://img.shields.io/badge/Release%20notes-v1.0.0--RC1-2b2b2b?style=flat-square" alt="Release notes"></a>
-<a href="https://github.com/bVan566/realmforge"><img src="https://img.shields.io/badge/Source-GitHub-2b2b2b?style=flat-square&logo=github" alt="Source on GitHub"></a>
-<img src="https://img.shields.io/badge/License-MIT-2b2b2b?style=flat-square" alt="MIT license">
-
-</td>
-<td width="45%" valign="top">
-
-**In the box**
-
-| | |
+| In the box | |
 | --- | --- |
 | **Monitor** | CPU, memory, GPU, network, storage, performance panel |
-| **Launch** | Up to 3 launcher bars, a 6-category app library |
-| **Everyday** | Clock, weather (optional), media controls, tasks, notes, notifications |
+| **Launch** | Up to 3 launcher bars and a 6-category app library |
+| **Everyday** | Clock, optional weather, media controls, tasks, notes, notifications |
 | **Desktop** | Wallpaper manager, system controls, optional work-area reservation |
 | **Safety net** | Backups, restore, per-module reset |
 
-<sub>Windows 10/11 · Rainmeter 4.5+</sub>
+**Status:** release candidate **1.0.0-RC1**, open for community use and feedback · Windows 10/11 · Rainmeter 4.5+
 
-</td>
-</tr>
-</table>
+<p>
+<a href="https://github.com/bVan566/realmforge/releases/download/v1.0.0-RC1/Realmforge_1.0.0-RC1.rmskin"><img src="https://img.shields.io/badge/Download-Realmforge__1.0.0--RC1.rmskin-7b3fe4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Realmforge_1.0.0-RC1.rmskin"></a>
+<br>
+<a href="https://github.com/bVan566/realmforge/releases/tag/v1.0.0-RC1"><img src="https://img.shields.io/badge/Release%20notes-v1.0.0--RC1-2b2b2b?style=flat-square" alt="Release notes"></a>
+<a href="https://github.com/bVan566/realmforge"><img src="https://img.shields.io/badge/Source-GitHub-2b2b2b?style=flat-square&logo=github" alt="Source on GitHub"></a>
+<img src="https://img.shields.io/badge/License-MIT-2b2b2b?style=flat-square" alt="MIT license">
+</p>
 
 ### 2. [ChromaChassis](https://github.com/bVan566/chromachassis): a transforming, video-reactive Video.js player skin
 
