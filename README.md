@@ -1,61 +1,114 @@
 <a href="https://bvansystems.com"><img src="assets/banner.jpg" alt="bVan! — Organized Chaos. Thinkers, Tinkerers, Troubadours. The bVan! logo over a purple-lit inventor's workshop." width="100%"></a>
 
-## Hey, I'm Billy.
+<h1 align="center">bVan! — Thinkers. Tinkerers. Troubadours.</h1>
 
-I build things. Some of them are games, some are AI systems that run real work, and some are odd little interactive machines that exist because I wanted to see if they could.
+<p align="center">
+  <b>Creative direction · Game development · Original software · Interactive experiences · Storytelling · Practical AI · Open source</b>
+</p>
 
-I'm the person behind **[bVan!](https://bvansystems.com)**, a creative and technical workshop for thinkers, tinkerers and troubadours, and **[Raven Six Creative](https://bvansystems.com/ravensix)**, its creative production arm. Before this I spent twenty-plus years keeping real systems running: Black Hawk maintenance, EMS and firefighting, field service and equipment repair. The habit stuck. Find out what's actually going on, then build the thing that fixes it.
+<p align="center">
+  <a href="https://bvansystems.com"><img src="https://img.shields.io/badge/bvansystems.com-the%20full%20workshop-7b3fe4?style=for-the-badge" alt="bvansystems.com"></a>
+  <a href="https://bvansystems.com/ravensix"><img src="https://img.shields.io/badge/Raven%20Six%20Creative-films%20%26%20production-2b2b2b?style=for-the-badge" alt="Raven Six Creative"></a>
+</p>
 
-What you'll find here: working demos, a game in progress, and a few experiments. Pull up a stool.
+**bVan!** is a creative and technical workshop. We design things people can see, play and use: desktop suites, media players, games, interactive pieces, films and the occasional AI system that keeps real work running. Some of it is free and open source. All of it starts the same way: find out what's actually going on, then build the thing.
+
+bVan! is run by Billy VanVorst, with **[Raven Six Creative](https://bvansystems.com/ravensix)** as its creative production arm. Before this came twenty-plus years of keeping real systems running: Black Hawk maintenance, EMS and firefighting, field service and equipment repair. Pull up a stool.
 
 ---
 
-## Featured builds
+## Featured projects
+
+### 1. [Realmforge](https://github.com/bVan566/realmforge): a complete, customizable Rainmeter desktop suite
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+One package turns a Windows desktop into a coordinated set of modules, all configured from a single **Control Panel**. No `.ini` editing, a first-run setup wizard where every step can be skipped, and saved layouts and themes you can import and export.
+
+Free community software from Raven Six Creative. No subscriptions, no ads, no paid features, no server and no data collection.
+
+**Status:** release candidate **1.0.0-RC1**, open for community use and feedback
+
+<a href="https://github.com/bVan566/realmforge/releases/download/v1.0.0-RC1/Realmforge_1.0.0-RC1.rmskin"><img src="https://img.shields.io/badge/Download-Realmforge__1.0.0--RC1.rmskin-7b3fe4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Realmforge_1.0.0-RC1.rmskin"></a><br>
+<a href="https://github.com/bVan566/realmforge/releases/tag/v1.0.0-RC1"><img src="https://img.shields.io/badge/Release%20notes-v1.0.0--RC1-2b2b2b?style=flat-square" alt="Release notes"></a>
+<a href="https://github.com/bVan566/realmforge"><img src="https://img.shields.io/badge/Source-GitHub-2b2b2b?style=flat-square&logo=github" alt="Source on GitHub"></a>
+<img src="https://img.shields.io/badge/License-MIT-2b2b2b?style=flat-square" alt="MIT license">
+
+</td>
+<td width="45%" valign="top">
+
+**In the box**
+
+| | |
+| --- | --- |
+| **Monitor** | CPU, memory, GPU, network, storage, performance panel |
+| **Launch** | Up to 3 launcher bars, a 6-category app library |
+| **Everyday** | Clock, weather (optional), media controls, tasks, notes, notifications |
+| **Desktop** | Wallpaper manager, system controls, optional work-area reservation |
+| **Safety net** | Backups, restore, per-module reset |
+
+<sub>Windows 10/11 · Rainmeter 4.5+</sub>
+
+</td>
+</tr>
+</table>
+
+### 2. [ChromaChassis](https://github.com/bVan566/chromachassis): a transforming, video-reactive Video.js player skin
+
+<a href="https://github.com/bVan566/chromachassis"><img src="assets/chromachassis-hero.jpg" alt="ChromaChassis fully expanded while playing a nebula scene: gunmetal monitor housing, VU meters and 5-band EQ risen above the command deck, lamps and seek fill tinted by the picture" width="100%"></a>
+
+A retro-futuristic hi-fi monitor for the web. The screen powers on like a CRT tube, a command deck unfolds into a full console, and working VU meters, a spectrum display and a 5-band EQ you can actually hear rise out of the chassis. The lamps and seek fill take their color from the picture.
+
+<p align="center">
+  <img src="assets/chromachassis-06-reactive-blue.jpg" width="32%" alt="A blue-lit scene: lamps and seek fill glow blue">
+  <img src="assets/chromachassis-07-reactive-gold.jpg" width="32%" alt="A bright warm scene: lamps and seek fill turn gold">
+  <img src="assets/chromachassis-08-reactive-copper.jpg" width="32%" alt="A dark scene with orange highlights: lamps and seek fill turn copper">
+  <br><sub>Video-reactive lighting: one console, three scenes, nothing themed by hand</sub>
+</p>
+
+**Status:** release candidate **1.0.0-rc.1** · free and open source (Apache-2.0) · standalone edition for Windows, npm package for web developers
+
+<p>
+<a href="https://github.com/bVan566/chromachassis/releases/download/v1.0.0-rc.1/chromachassis-1.0.0-rc.1-standalone.zip"><img src="https://img.shields.io/badge/Download-standalone%20edition%20(.zip)-7b3fe4?style=for-the-badge&logo=windows&logoColor=white" alt="Download the ChromaChassis standalone edition"></a>
+<a href="https://www.npmjs.com/package/chromachassis"><img src="https://img.shields.io/npm/v/chromachassis/next?label=npm%20chromachassis%40next&style=for-the-badge&logo=npm&color=cb3837" alt="chromachassis on npm"></a>
+<br>
+<a href="https://github.com/bVan566/chromachassis/releases/tag/v1.0.0-rc.1"><img src="https://img.shields.io/badge/Release%20notes-v1.0.0--rc.1-2b2b2b?style=flat-square" alt="Release notes"></a>
+<a href="https://github.com/bVan566/chromachassis"><img src="https://img.shields.io/badge/Source-GitHub-2b2b2b?style=flat-square&logo=github" alt="Source on GitHub"></a>
+<a href="https://github.com/bVan566/chromachassis/releases/download/v1.0.0-rc.1/chromachassis-original-competition-entry.mp4"><img src="https://img.shields.io/badge/Original%20competition%20demo-MP4%2C%2035%20s-2b2b2b?style=flat-square" alt="Original competition demo video"></a>
+</p>
+
+```sh
+npm install chromachassis@next @videojs/html@10.3.0
+```
+
+### 3. [Megablock Legends](https://github.com/bVan566/megablock-legends-showcase): a cyberpunk roguelike in active development
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/bVan566/megablock-legends-showcase"><img src="assets/megablock-cover.jpg" alt="Megablock Legends development build: a Gunner fights a raider in an isometric maintenance workshop"></a>
-
-### [Megablock Legends](https://github.com/bVan566/megablock-legends-showcase)
-An original isometric action roguelike I'm building in Unity. Take contracts, descend into the Megablocks, fight, loot, and decide when to cash out. The playable prototype has real-time combat, two archetypes (Gunner and Technomage), a safehouse and character progression.
-
-**Status:** in development · private playtests · not publicly released
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/bVan566/mo-marketing-operations-showcase"><img src="assets/mo-cover.jpg" alt="Illustration of Mo's marketing loop: plan, check, lock, confirm the account, schedule, read it back, reconcile, with a human gate for strategy, spending and brand decisions"></a>
 
-### [Mo: AI marketing operations](https://github.com/bVan566/mo-marketing-operations-showcase)
-Three brands, one marketing loop: plan it, make it, check it, schedule it, and confirm it really went out. Mo runs that loop and keeps evidence of every step. Strategy, spending and brand calls still come to me.
+An original isometric action roguelike built in Unity, set in a gritty city where technology and magic are just tools of the trade. Take contracts, descend into the Megablocks, fight, loot, and decide when to cash out.
 
-**Status:** in regular internal use · case study (implementation is private)
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/bVan566/ilsa-workflow-assessment"><img src="assets/ilsa-cover.jpg" alt="Ilsa running the guided sample: a discovery question on the left and the workflow map filling in on the right"></a>
+The playable prototype has real-time combat, two archetypes (Gunner and Technomage), procedural floors, a safehouse and persistent character progression.
 
-### [Ilsa: workflow assessment](https://github.com/bVan566/ilsa-workflow-assessment)
-"We keep losing customers and I don't know why." Ilsa asks one good question at a time, maps how the work really moves, and only recommends fixes once the process is understood. Every finding points back to the owner's own words.
+**Status:** in active development · private playtests · not publicly released
 
-**Status:** working prototype · [90-second demo](https://youtu.be/ykFrvLkGzrQ) · 108 tests
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/bVan566/situation-model-demo"><img src="assets/situation-model-cover.jpg" alt="Situation Model board after an approved refund closed: columns NOW, NEXT, WAITING, DECISIONS, WATCHING, CLOSED, with the item details on the right"></a>
+[Screenshots, artwork and notes →](https://github.com/bVan566/megablock-legends-showcase) · [bvansystems.com →](https://bvansystems.com/creations/megablock-legends)
 
-### [Situation Model](https://github.com/bVan566/situation-model-demo)
-How does an automated system know what needs attention, what it's allowed to do, and whether the job actually got done? This demo answers all three, and has a Failure Lab where you can try to break it.
-
-**Status:** working demo · [60-second demo](https://youtu.be/GJPaSocJnpc) · 52 tests
 </td>
 </tr>
 </table>
 
 ---
 
-## Inside the workshop
+## More from the workshop
 
-Smaller builds, experiments and creative work. Most of these live on [bvansystems.com](https://bvansystems.com/creations).
+Interactive pieces, publishing and production work. Most of it lives on [bvansystems.com](https://bvansystems.com/creations).
 
 <table>
 <tr>
@@ -72,9 +125,9 @@ Smaller builds, experiments and creative work. Most of these live on [bvansystem
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://bvansystems.com/media-deck"><img src="assets/media-deck-controls.png" alt="Media Deck MD-1 controls: analog left and right VU meters, a five-band equalizer and the transport bar" width="100%"></a>
+<a href="https://github.com/bVan566/mo-marketing-operations-showcase"><img src="assets/mo-cover.jpg" alt="Illustration of Mo's marketing loop: plan, check, lock, confirm the account, schedule, read it back, reconcile, with a human gate for strategy, spending and brand decisions" width="100%"></a>
 
-**[Media Deck MD-1](https://bvansystems.com/media-deck)**: a retro-futuristic skin for the Video.js player, a hi-fi monitor that powers on with a CRT glow.
+**[Mo: marketing operations](https://github.com/bVan566/mo-marketing-operations-showcase)**: three brands, one loop. Plan it, make it, check it, schedule it, and confirm it really went out, with strategy, spending and brand calls kept human. Case study; implementation is private.
 </td>
 <td width="50%" valign="top">
 <a href="https://www.amazon.com/dp/B0HHYP413S"><img src="assets/pool-owners-field-guide.webp" alt="Cover of the Pool Owner's Field Guide" width="100%"></a>
@@ -84,31 +137,50 @@ Smaller builds, experiments and creative work. Most of these live on [bvansystem
 </tr>
 </table>
 
-Also on the bench:
-
-- **Poe**: a personal AI partner that keeps context over time and coordinates the specialised agents around it. Private, in development.
-- **Market Scout**: a reusable research workflow for jobs, competitions and market opportunities. Internal.
 - **[Raven Six films](https://bvansystems.com/ravensix#portfolio)**: short competition films and spec spots, including *The Unfolding* and *The Emberline Archive*.
 
 ---
 
-## Under the hood
+## Free and open source
 
-For the engineers. These write-ups explain the architecture the working demos are built on.
+| Project | What it is | License |
+| --- | --- | --- |
+| [Realmforge](https://github.com/bVan566/realmforge) | Modular Rainmeter desktop suite | MIT (software) · CC BY-NC-SA 4.0 (theme artwork) |
+| [ChromaChassis](https://github.com/bVan566/chromachassis) | Transforming Video.js v10 player skin · [npm](https://www.npmjs.com/package/chromachassis) | Apache-2.0 |
 
-| Repository | What it covers |
-| --- | --- |
-| [AI Operations Situation Model](https://github.com/bVan566/ai-operations-situation-model) | The state model behind the Situation Model demo: five attention states, authority separate from priority, terminal conditions, reconciliation. |
-| [Multi-Agent Operations Architecture](https://github.com/bVan566/multi-agent-operations-architecture) | Specialised AI roles with explicit responsibilities, bounded authority, defined handoffs and human escalation. |
-| [Human-in-the-Loop AI Production Pipeline](https://github.com/bVan566/human-in-the-loop-ai-pipeline) | Production with independent QA, purposeful human approval, and verification that a release actually happened. |
-
-The thread running through all of it: **use AI where interpretation or generation adds value, and plain deterministic code where rules, authority and reliability matter more.**
+Bug reports and ideas are welcome in each repository's Issues.
 
 ---
 
-## Connect
+## Previous work: AI implementation
 
-**[bvansystems.com](https://bvansystems.com)** is the full workshop: every creation, demo and film in one place.
-**[Raven Six Creative](https://bvansystems.com/ravensix)** is where the creative production work lives.
+Working demos and write-ups from our applied-AI work. The thread through all of it: **use AI where interpretation or generation adds value, and plain deterministic code where rules, authority and reliability matter more.**
 
-*bVan! — Organized Chaos.*
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/bVan566/ilsa-workflow-assessment"><img src="assets/ilsa-cover.jpg" alt="Ilsa running the guided sample: a discovery question on the left and the workflow map filling in on the right" width="100%"></a>
+
+**[Ilsa: workflow assessment](https://github.com/bVan566/ilsa-workflow-assessment)**: asks one good question at a time, maps how the work really moves, and only recommends fixes once the process is understood. Working prototype · [90-second demo](https://youtu.be/ykFrvLkGzrQ)
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/bVan566/situation-model-demo"><img src="assets/situation-model-cover.jpg" alt="Situation Model board after an approved refund closed: columns NOW, NEXT, WAITING, DECISIONS, WATCHING, CLOSED, with the item details on the right" width="100%"></a>
+
+**[Situation Model](https://github.com/bVan566/situation-model-demo)**: how an automated system knows what needs attention, what it's allowed to do, and whether the job really got done. Includes a Failure Lab. Working demo · [60-second demo](https://youtu.be/GJPaSocJnpc)
+</td>
+</tr>
+</table>
+
+| Architecture write-up | What it covers |
+| --- | --- |
+| [AI Operations Situation Model](https://github.com/bVan566/ai-operations-situation-model) | Five attention states, authority separate from priority, terminal conditions, reconciliation. |
+| [Multi-Agent Operations Architecture](https://github.com/bVan566/multi-agent-operations-architecture) | Specialised AI roles with explicit responsibilities, bounded authority, defined handoffs and human escalation. |
+| [Human-in-the-Loop AI Production Pipeline](https://github.com/bVan566/human-in-the-loop-ai-pipeline) | Independent QA, purposeful human approval, and verification that a release actually happened. |
+
+---
+
+<p align="center">
+  <a href="https://bvansystems.com"><b>bvansystems.com</b></a> · every creation, demo and film in one place<br>
+  <a href="https://bvansystems.com/ravensix"><b>Raven Six Creative</b></a> · creative production<br><br>
+  <i>bVan! — Organized Chaos.</i>
+</p>
