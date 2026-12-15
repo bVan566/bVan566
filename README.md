@@ -19,28 +19,24 @@ bVan! is run by Billy VanVorst, with **[Raven Six Creative](https://bvansystems.
 
 ## Featured projects
 
-### 1. [Realmforge](https://github.com/bVan566/realmforge): a complete, customizable Rainmeter desktop suite
-<a href="https://github.com/bVan566/realmforge"><img src="assets/realmforge-desktop.jpg" alt="Realmforge on a Windows desktop: performance, GPU, memory, network, storage and CPU monitors on the left; notification panel, application library, user profile, clock and weather in the middle; task manager, system controls, media player and wallpaper manager on the right; the setup wizard open in front and the application launcher bar along the bottom" width="100%"></a>
+### 1. [The Wayfarer's Folio](https://github.com/bVan566/wayfarers-folio): an RPG companion for World of Warcraft Forever
 
-One package turns a Windows desktop into a coordinated set of modules, all configured from a single **Control Panel**. No `.ini` editing, a first-run setup wizard where every step can be skipped, and saved layouts and themes you can import and export. Free community software from Raven Six Creative: no subscriptions, no ads, no paid features, no server and no data collection.
+<a href="https://github.com/bVan566/wayfarers-folio"><img src="assets/wayfarers-folio-overview.png" alt="The Wayfarer's Folio window showing a demo character: experience, attributes, active effects, spell and defense statistics, and the player's own records" width="100%"></a>
 
-| In the box | |
-| --- | --- |
-| **Monitor** | CPU, memory, GPU, network, storage, performance panel |
-| **Launch** | Up to 3 launcher bars and a 6-category app library |
-| **Everyday** | Clock, optional weather, media controls, tasks, notes, notifications |
-| **Desktop** | Wallpaper manager, system controls, optional work-area reservation |
-| **Safety net** | Backups, restore, per-module reset |
+*Every adventure has a story.* Play, log out, and your characters are up to date: equipment, talents, spells, bags, professions, quests and reputation, with a planner and an RP journal of your own, plus a small desktop widget for the character you're playing. It reads only what the WoW Tools Forever add-on saves, never touches the game, and makes no network connections. Built on the [TinkerCanvas](https://github.com/bVan566/tinkercanvas) desktop engine.
 
-**Status:** release candidate **1.0.0-RC1**, open for community use and feedback · Windows 10/11 · Rainmeter 4.5+
+**Status:** **0.2.0**, formerly Adventurer's Ledger · Windows 11 · free and open source (MIT)
 
 <p>
-<a href="https://github.com/bVan566/realmforge/releases/download/v1.0.0-RC1/Realmforge_1.0.0-RC1.rmskin"><img src="https://img.shields.io/badge/Download-Realmforge__1.0.0--RC1.rmskin-7b3fe4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Realmforge_1.0.0-RC1.rmskin"></a>
+<a href="https://github.com/bVan566/wayfarers-folio/releases/download/v0.2.0/wayfarers-folio-0.2.0-windows-x64.zip"><img src="https://img.shields.io/badge/Download-wayfarers--folio--0.2.0.zip-7b3fe4?style=for-the-badge&logo=windows&logoColor=white" alt="Download wayfarers-folio-0.2.0-windows-x64.zip"></a>
 <br>
-<a href="https://github.com/bVan566/realmforge/releases/tag/v1.0.0-RC1"><img src="https://img.shields.io/badge/Release%20notes-v1.0.0--RC1-2b2b2b?style=flat-square" alt="Release notes"></a>
-<a href="https://github.com/bVan566/realmforge"><img src="https://img.shields.io/badge/Source-GitHub-2b2b2b?style=flat-square&logo=github" alt="Source on GitHub"></a>
+<a href="https://github.com/bVan566/wayfarers-folio/releases/tag/v0.2.0"><img src="https://img.shields.io/badge/Release%20notes-v0.2.0-2b2b2b?style=flat-square" alt="Release notes"></a>
+<a href="https://github.com/bVan566/wayfarers-folio"><img src="https://img.shields.io/badge/Source-GitHub-2b2b2b?style=flat-square&logo=github" alt="Source on GitHub"></a>
 <img src="https://img.shields.io/badge/License-MIT-2b2b2b?style=flat-square" alt="MIT license">
+<a href="https://slint.dev"><img src="assets/made-with-slint.svg" alt="Made with Slint" height="20"></a>
 </p>
+
+<sub>An unofficial, independent companion application. It is not affiliated with, endorsed by, or sponsored by Blizzard Entertainment. World of Warcraft is a trademark of Blizzard Entertainment, Inc.</sub>
 
 ### 2. [ChromaChassis](https://github.com/bVan566/chromachassis): a transforming, video-reactive Video.js player skin
 
@@ -123,6 +119,8 @@ Interactive pieces, publishing and production work. Most of it lives on [bvansys
 | --- | --- | --- |
 | [Realmforge](https://github.com/bVan566/realmforge) | Modular Rainmeter desktop suite | MIT (software) · CC BY-NC-SA 4.0 (theme artwork) |
 | [ChromaChassis](https://github.com/bVan566/chromachassis) | Transforming Video.js v10 player skin · [npm](https://www.npmjs.com/package/chromachassis) | Apache-2.0 |
+| [The Wayfarer's Folio](https://github.com/bVan566/wayfarers-folio) | World of Warcraft Forever companion: characters, planner, RP journal | MIT (code) · CC BY 3.0 icons · CC BY 4.0 talent data |
+| [TinkerCanvas](https://github.com/bVan566/tinkercanvas) | Lightweight desktop widgets for Windows 11, and the engine behind the Folio | MIT |
 
 Bug reports and ideas are welcome in each repository's Issues.
 
