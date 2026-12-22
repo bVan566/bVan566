@@ -93,7 +93,14 @@ npm install chromachassis@next @videojs/html@10.3.0
 
 An original isometric cyberpunk-fantasy action roguelike built in Unity, set in a gritty city where technology and magic are just tools of the trade. Take contracts, descend into the Megablocks, fight, loot, and decide when to cash out. The playable prototype has real-time combat, two archetypes (Gunner and Technomage), procedural floors, a safehouse and persistent character progression.
 
-**Status:** in active development · private playtests · not publicly released
+**Status:** public playtest demo out now (**work in progress**, Gunner only) · Windows 10 or 11 · free download
+
+<p>
+<a href="https://github.com/bVan566/megablock-legends-showcase/releases/download/v0.2.0-playtest-demo.1/MegablockLegends_PlaytestDemo_1c6155a_Win64.zip"><img src="https://img.shields.io/badge/Download-playtest%20demo%20(.zip)-7b3fe4?style=for-the-badge&logo=windows&logoColor=white" alt="Download the Megablock Legends playtest demo"></a>
+<br>
+<a href="https://github.com/bVan566/megablock-legends-showcase/releases/tag/v0.2.0-playtest-demo.1"><img src="https://img.shields.io/badge/Release%20notes-playtest%20demo-2b2b2b?style=flat-square" alt="Release notes"></a>
+<a href="https://github.com/bVan566/megablock-legends-showcase/issues"><img src="https://img.shields.io/badge/Feedback-Issues-2b2b2b?style=flat-square&logo=github" alt="Send feedback"></a>
+</p>
 
 [Screenshots, artwork and notes →](https://github.com/bVan566/megablock-legends-showcase) · [bvansystems.com →](https://bvansystems.com/creations/megablock-legends)
 
