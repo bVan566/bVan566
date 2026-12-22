@@ -25,12 +25,13 @@ bVan! is run by Billy VanVorst, with **[Raven Six Creative](https://bvansystems.
 
 *Every adventure has a story.* Play, log out, and your characters are up to date: equipment, talents, spells, bags, professions, quests and reputation, with a planner and an RP journal of your own, plus a small desktop widget for the character you're playing. It reads only what the WoW Tools Forever add-on saves, never touches the game, and makes no network connections. Built on the [TinkerCanvas](https://github.com/bVan566/tinkercanvas) desktop engine.
 
-**Status:** **0.2.0**, formerly Adventurer's Ledger · Windows 11 · free and open source (MIT)
+**Status:** **0.3.1**, formerly Adventurer's Ledger · Windows 11 installer or portable zip · free and open source (MIT)
 
 <p>
-<a href="https://github.com/bVan566/wayfarers-folio/releases/download/v0.2.0/wayfarers-folio-0.2.0-windows-x64.zip"><img src="https://img.shields.io/badge/Download-wayfarers--folio--0.2.0.zip-7b3fe4?style=for-the-badge&logo=windows&logoColor=white" alt="Download wayfarers-folio-0.2.0-windows-x64.zip"></a>
+<a href="https://github.com/bVan566/wayfarers-folio/releases/download/v0.3.1/wayfarers-folio-0.3.1-setup.exe"><img src="https://img.shields.io/badge/Download-wayfarers--folio--0.3.1--setup.exe-7b3fe4?style=for-the-badge&logo=windows&logoColor=white" alt="Download wayfarers-folio-0.3.1-setup.exe"></a>
 <br>
-<a href="https://github.com/bVan566/wayfarers-folio/releases/tag/v0.2.0"><img src="https://img.shields.io/badge/Release%20notes-v0.2.0-2b2b2b?style=flat-square" alt="Release notes"></a>
+<a href="https://github.com/bVan566/wayfarers-folio/releases/download/v0.3.1/wayfarers-folio-0.3.1-windows-x64.zip"><img src="https://img.shields.io/badge/Portable-.zip-2b2b2b?style=flat-square&logo=windows" alt="Portable zip"></a>
+<a href="https://github.com/bVan566/wayfarers-folio/releases/tag/v0.3.1"><img src="https://img.shields.io/badge/Release%20notes-v0.3.1-2b2b2b?style=flat-square" alt="Release notes"></a>
 <a href="https://github.com/bVan566/wayfarers-folio"><img src="https://img.shields.io/badge/Source-GitHub-2b2b2b?style=flat-square&logo=github" alt="Source on GitHub"></a>
 <img src="https://img.shields.io/badge/License-MIT-2b2b2b?style=flat-square" alt="MIT license">
 <a href="https://slint.dev"><img src="assets/made-with-slint.svg" alt="Made with Slint" height="20"></a>
@@ -38,7 +39,27 @@ bVan! is run by Billy VanVorst, with **[Raven Six Creative](https://bvansystems.
 
 <sub>An unofficial, independent companion application. It is not affiliated with, endorsed by, or sponsored by Blizzard Entertainment. World of Warcraft is a trademark of Blizzard Entertainment, Inc.</sub>
 
-### 2. [ChromaChassis](https://github.com/bVan566/chromachassis): a transforming, video-reactive Video.js player skin
+### 2. [TinkerCanvas](https://github.com/bVan566/tinkercanvas): desktop widgets, Stealth Mode and Wallpaper Studio for Windows 11
+
+<a href="https://github.com/bVan566/tinkercanvas"><img src="assets/tinkercanvas-widgets.png" alt="TinkerCanvas's CPU, RAM and storage widgets on a Windows 11 desktop: glassy purple cards with usage bars" width="276" align="right"></a>
+
+*Your desktop. Your canvas.* Small, glassy widgets for CPU, memory, storage, GPU, network, weather, a clock and the Recycle Bin. They sit below your windows, follow your accent colour, and rearrange themselves as you resize them. **Stealth Mode** swaps them for one slim bar that slides in from the top of the screen. **Wallpaper Studio** turns folders of your own pictures into a fitted wallpaper slideshow and a screen saver. It is also the engine behind The Wayfarer's Folio.
+
+**Status:** **0.4.0** · Windows 11 installer or portable zip · free and open source (MIT)
+
+<p>
+<a href="https://github.com/bVan566/tinkercanvas/releases/download/v0.4.0/tinkercanvas-0.4.0-setup.exe"><img src="https://img.shields.io/badge/Download-tinkercanvas--0.4.0--setup.exe-7b3fe4?style=for-the-badge&logo=windows&logoColor=white" alt="Download tinkercanvas-0.4.0-setup.exe"></a>
+<br>
+<a href="https://github.com/bVan566/tinkercanvas/releases/download/v0.4.0/tinkercanvas-0.4.0-windows-x64.zip"><img src="https://img.shields.io/badge/Portable-.zip-2b2b2b?style=flat-square&logo=windows" alt="Portable zip"></a>
+<a href="https://github.com/bVan566/tinkercanvas/releases/tag/v0.4.0"><img src="https://img.shields.io/badge/Release%20notes-v0.4.0-2b2b2b?style=flat-square" alt="Release notes"></a>
+<a href="https://github.com/bVan566/tinkercanvas"><img src="https://img.shields.io/badge/Source-GitHub-2b2b2b?style=flat-square&logo=github" alt="Source on GitHub"></a>
+<img src="https://img.shields.io/badge/License-MIT-2b2b2b?style=flat-square" alt="MIT license">
+<a href="https://slint.dev"><img src="assets/made-with-slint.svg" alt="Made with Slint" height="20"></a>
+</p>
+
+<br clear="right">
+
+### 3. [ChromaChassis](https://github.com/bVan566/chromachassis): a transforming, video-reactive Video.js player skin
 
 <a href="https://github.com/bVan566/chromachassis"><img src="assets/chromachassis-hero.jpg" alt="ChromaChassis fully expanded while playing a nebula scene: gunmetal monitor housing, VU meters and 5-band EQ risen above the command deck, lamps and seek fill tinted by the picture" width="100%"></a>
 
@@ -66,7 +87,7 @@ A retro-futuristic hi-fi monitor for the web. The screen powers on like a CRT tu
 npm install chromachassis@next @videojs/html@10.3.0
 ```
 
-### 3. [Megablock Legends](https://github.com/bVan566/megablock-legends-showcase): a cyberpunk roguelike in active development
+### 4. [Megablock Legends](https://github.com/bVan566/megablock-legends-showcase): a cyberpunk roguelike in active development
 
 <a href="https://github.com/bVan566/megablock-legends-showcase"><img src="assets/megablock-key-art.webp" alt="Megablock Legends key art: four mercenaries look out over a neon-lit cyberpunk city above the Megablocks, with the tagline Contracts. Descent. Legend., six feature highlights, and four panels for Fight, Explore, Loot and Return" width="100%"></a>
 
@@ -120,7 +141,7 @@ Interactive pieces, publishing and production work. Most of it lives on [bvansys
 | [Realmforge](https://github.com/bVan566/realmforge) | Modular Rainmeter desktop suite | MIT (software) · CC BY-NC-SA 4.0 (theme artwork) |
 | [ChromaChassis](https://github.com/bVan566/chromachassis) | Transforming Video.js v10 player skin · [npm](https://www.npmjs.com/package/chromachassis) | Apache-2.0 |
 | [The Wayfarer's Folio](https://github.com/bVan566/wayfarers-folio) | World of Warcraft Forever companion: characters, planner, RP journal | MIT (code) · CC BY 3.0 icons · CC BY 4.0 talent data |
-| [TinkerCanvas](https://github.com/bVan566/tinkercanvas) | Lightweight desktop widgets for Windows 11, and the engine behind the Folio | MIT |
+| [TinkerCanvas](https://github.com/bVan566/tinkercanvas) | Desktop widgets, Stealth Mode and Wallpaper Studio for Windows 11, and the engine behind the Folio | MIT |
 
 Bug reports and ideas are welcome in each repository's Issues.
 
