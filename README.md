@@ -25,13 +25,13 @@ bVan! is run by Billy VanVorst, with **[Raven Six Creative](https://bvansystems.
 
 *Every adventure has a story.* Play, log out, and your characters are up to date: equipment, talents, spells, bags, professions, quests and reputation, with a planner and an RP journal of your own, plus a small desktop widget for the character you're playing. It reads only what the WoW Tools Forever add-on saves, never touches the game, and makes no network connections. Built on the [TinkerCanvas](https://github.com/bVan566/tinkercanvas) desktop engine.
 
-**Status:** **0.3.1**, formerly Adventurer's Ledger · Windows 11 installer or portable zip · free and open source (MIT)
+**Status:** **0.3.2**, formerly Adventurer's Ledger · Windows 11 installer or portable zip · free and open source (MIT)
 
 <p>
-<a href="https://github.com/bVan566/wayfarers-folio/releases/download/v0.3.1/wayfarers-folio-0.3.1-setup.exe"><img src="https://img.shields.io/badge/Download-wayfarers--folio--0.3.1--setup.exe-7b3fe4?style=for-the-badge&logo=windows&logoColor=white" alt="Download wayfarers-folio-0.3.1-setup.exe"></a>
+<a href="https://github.com/bVan566/wayfarers-folio/releases/download/v0.3.2/wayfarers-folio-0.3.2-setup.exe"><img src="https://img.shields.io/badge/Download-wayfarers--folio--0.3.2--setup.exe-7b3fe4?style=for-the-badge&logo=windows&logoColor=white" alt="Download wayfarers-folio-0.3.2-setup.exe"></a>
 <br>
-<a href="https://github.com/bVan566/wayfarers-folio/releases/download/v0.3.1/wayfarers-folio-0.3.1-windows-x64.zip"><img src="https://img.shields.io/badge/Portable-.zip-2b2b2b?style=flat-square&logo=windows" alt="Portable zip"></a>
-<a href="https://github.com/bVan566/wayfarers-folio/releases/tag/v0.3.1"><img src="https://img.shields.io/badge/Release%20notes-v0.3.1-2b2b2b?style=flat-square" alt="Release notes"></a>
+<a href="https://github.com/bVan566/wayfarers-folio/releases/download/v0.3.2/wayfarers-folio-0.3.2-windows-x64.zip"><img src="https://img.shields.io/badge/Portable-.zip-2b2b2b?style=flat-square&logo=windows" alt="Portable zip"></a>
+<a href="https://github.com/bVan566/wayfarers-folio/releases/tag/v0.3.2"><img src="https://img.shields.io/badge/Release%20notes-v0.3.2-2b2b2b?style=flat-square" alt="Release notes"></a>
 <a href="https://github.com/bVan566/wayfarers-folio"><img src="https://img.shields.io/badge/Source-GitHub-2b2b2b?style=flat-square&logo=github" alt="Source on GitHub"></a>
 <img src="https://img.shields.io/badge/License-MIT-2b2b2b?style=flat-square" alt="MIT license">
 <a href="https://slint.dev"><img src="assets/made-with-slint.svg" alt="Made with Slint" height="20"></a>
